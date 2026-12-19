@@ -1,0 +1,1147 @@
+{
+ "generated_at": "2026-12-19T17:30:47.093Z",
+ "modes": {
+  "github": "api (token)",
+  "producthunt": "atom feed",
+  "x": "manual import"
+ },
+ "counts": {
+  "github": 12,
+  "producthunt": 48,
+  "x": 0
+ },
+ "errors": [],
+ "leads": [
+  {
+   "company": "Supabase",
+   "github": "supabase/supabase",
+   "website": "github.com/supabase/supabase",
+   "release_version": "v1.26.08",
+   "release_date": "2026-08-07T13:57:57Z",
+   "release_url": "https://github.com/supabase/supabase/releases/tag/v1.26.08",
+   "releases_90d": 0,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "The Edge Functions overview page now shows each function's error rates…",
+    "Extension version pinning is deprecated: from August 5, an explicit ve…",
+    "The Management API analytics/endpoints/logs.all endpoint is migrating …",
+    "Supabase now blocks all changes to the realtime schema: creating, alte…"
+   ],
+   "name": "",
+   "email": "support@supabase.io",
+   "twitter": "supabase",
+   "contact_url": "https://supabase.com",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Cal.com, Inc.",
+   "github": "calcom/cal.com",
+   "website": "github.com/calcom/cal.com",
+   "release_version": "v6.2.0",
+   "release_date": "2026-03-01T23:49:01Z",
+   "release_url": "https://github.com/calcom/cal.diy/releases/tag/v6.2.0",
+   "releases_90d": 0,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "Show invite link settings modal when clicking edit invite link in team…",
+    "Exclude test files from CODEOWNERS foundation approval",
+    "Preserve existing enabled state during seed",
+    "Use randomString() for booking uid in slots e2e tests to avoid unique …"
+   ],
+   "name": "",
+   "email": "support@cal.com",
+   "twitter": "calcom",
+   "contact_url": "https://cal.com",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Langfuse",
+   "github": "langfuse/langfuse",
+   "website": "github.com/langfuse/langfuse",
+   "release_version": "v4.101.0",
+   "release_date": "2026-12-17T22:32:18Z",
+   "release_url": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0",
+   "releases_90d": 30,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "Apply FINAL only to the table it is written on",
+    "Keep top-level text beside tool calls in normalized IO",
+    "Label Slack failures, link merged PRs, and filter manual deploy alerts",
+    "Clarify the ClickHouse billing move notices and show times in UTC"
+   ],
+   "name": "",
+   "email": "contact@langfuse.com",
+   "twitter": "langfuse",
+   "contact_url": "https://langfuse.com",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Formbricks",
+   "github": "formbricks/formbricks",
+   "website": "github.com/formbricks/formbricks",
+   "release_version": "6.3.1",
+   "release_date": "2026-12-18T15:37:17Z",
+   "release_url": "https://github.com/formbricks/formbricks/releases/tag/6.3.1",
+   "releases_90d": 30,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "Fix a high-severity availability issue where an unauthenticated reques…",
+    "Pin Hub 0.15.0 and Taxonomy 0.2.0 for AI Taxonomy 2 (backport 10688 to…",
+    "Launch the image smoke browser again when it crashes on startup [ENG-8…",
+    "Action required for installs with custom Hub or Taxonomy image pins. I…"
+   ],
+   "name": "",
+   "email": "hola@formbricks.com",
+   "twitter": "formbricks",
+   "contact_url": "https://formbricks.com",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Twenty",
+   "github": "twentyhq/twenty",
+   "website": "github.com/twentyhq/twenty",
+   "release_version": "twenty/v2.74.0",
+   "release_date": "2026-12-18T15:01:03Z",
+   "release_url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0",
+   "releases_90d": 30,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "[BREAKINGCHANGE] Require direction on calls and role on call participa…",
+    "Set the assignee from the Send to Inbox step",
+    "Let apps read their workspace subscription",
+    "Call recorder: let self-hosted servers set the media upload base URL"
+   ],
+   "name": "",
+   "email": "",
+   "twitter": "",
+   "contact_url": "https://twenty.com",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Trigger.dev",
+   "github": "triggerdotdev/trigger.dev",
+   "website": "github.com/triggerdotdev/trigger.dev",
+   "release_version": "v4.9.10",
+   "release_date": "2026-12-18T10:52:05Z",
+   "release_url": "https://github.com/triggerdotdev/trigger.dev/releases/tag/v4.9.10",
+   "releases_90d": 30,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "Tasks deployed with node-26 now use Node.js 26.15.1, which fixes a cri…"
+   ],
+   "name": "",
+   "email": "hello@trigger.dev",
+   "twitter": "triggerdotdev",
+   "contact_url": "https://trigger.dev",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "documenso",
+   "github": "documenso/documenso",
+   "website": "github.com/documenso/documenso",
+   "release_version": "v2.23.1",
+   "release_date": "2026-12-14T21:52:43Z",
+   "release_url": "https://github.com/documenso/documenso/releases/tag/v2.23.1",
+   "releases_90d": 7,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "v2.23.1"
+   ],
+   "name": "",
+   "email": "hi@documenso.com",
+   "twitter": "documenso",
+   "contact_url": "https://documenso.com",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Novu",
+   "github": "novuhq/novu",
+   "website": "github.com/novuhq/novu",
+   "release_version": "@novu/react@v3.22.0",
+   "release_date": "2026-12-15T12:10:10Z",
+   "release_url": "https://github.com/novuhq/novu/releases/tag/%40novu/react%40v3.22.0",
+   "releases_90d": 21,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "Js,react,api-service: show a subscriber token notice in Novu component…",
+    "Js: keep the Inbox session out of the socket URL fixes NV-9448",
+    "Js,react: switch context on a token session with novu.changeContext() …",
+    "Js: time out a token source that never answers fixes NV-9685"
+   ],
+   "name": "",
+   "email": "support@novu.co",
+   "twitter": "novuhq",
+   "contact_url": "https://go.novu.co/github",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Hoppscotch",
+   "github": "hoppscotch/hoppscotch",
+   "website": "github.com/hoppscotch/hoppscotch",
+   "release_version": "2026.11.1",
+   "release_date": "2026-11-30T11:15:27Z",
+   "release_url": "https://github.com/hoppscotch/hoppscotch/releases/tag/2026.11.1",
+   "releases_90d": 6,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "Restore SPA fallback broken by Caddy 2.11.9",
+    "Stable release fixes",
+    "Return to the vendored app on a failed connect",
+    "Recover a failed connect from another instance"
+   ],
+   "name": "",
+   "email": "support@hoppscotch.io",
+   "twitter": "hoppscotch_io",
+   "contact_url": "https://hoppscotch.com",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "refine",
+   "github": "refinedev/refine",
+   "website": "github.com/refinedev/refine",
+   "release_version": "@refinedev/core@5.0.12",
+   "release_date": "2026-04-02T16:44:33Z",
+   "release_url": "https://github.com/refinedev/refine/releases/tag/%40refinedev/core%405.0.12",
+   "releases_90d": 0,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "7372 59c6470ca0ecff0588f749ef4530312e7537bfdd Thanks @alicanerdurmaz! …"
+   ],
+   "name": "",
+   "email": "info@refine.dev",
+   "twitter": "refine_dev",
+   "contact_url": "https://refine.dev",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Mendable AI is now Firecrawl",
+   "github": "mendableai/firecrawl",
+   "website": "github.com/mendableai/firecrawl",
+   "release_version": "v2.11.0",
+   "release_date": "2026-06-19T15:09:30Z",
+   "release_url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0",
+   "releases_90d": 0,
+   "releases_capped": true,
+   "launch_video": "none",
+   "changelog": [
+    "Firecrawl Research Index — Added a specialized index for agentic AI/ML…",
+    "Keyless access for core endpoints — Use /scrape, /search, /interact, a…",
+    "Automatic PII redaction — Added a redactPII option that strips persona…",
+    "DeterministicJson format — Added a format that returns structured JSON…"
+   ],
+   "name": "",
+   "email": "",
+   "twitter": "",
+   "contact_url": "https://github.com/firecrawl",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Dub.co",
+   "github": "dubinc/dub",
+   "website": "github.com/dubinc/dub",
+   "name": "",
+   "email": "support@dub.co",
+   "twitter": "dubdotco",
+   "contact_url": "https://dub.co",
+   "team_size": null,
+   "source": "github",
+   "list_name": "GitHub releases (live)"
+  },
+  {
+   "company": "Agentrail",
+   "name": "Jonno Riekwel",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T06:07:16-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Analytics, Evals & Gateway for AI Agent Users"
+   ],
+   "release_url": "https://www.producthunt.com/products/agentrail-2",
+   "contact_url": "https://www.producthunt.com/products/agentrail-2",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Perplexity for Engineering",
+   "name": "Nico Lumma",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T11:49:16-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "The coding agent that switches models mid-task"
+   ],
+   "release_url": "https://www.producthunt.com/products/perplexity-ai",
+   "contact_url": "https://www.producthunt.com/products/perplexity-ai",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "HeyGen Identity Vault",
+   "name": "Deepak 🏆",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-18T06:53:02-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Protect your likeness from unauthorized AI avatar creation"
+   ],
+   "release_url": "https://www.producthunt.com/products/heygen",
+   "contact_url": "https://www.producthunt.com/products/heygen",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "DeepSeek-V4.1-Flash-1214",
+   "name": "Rohan Chaubey",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-14T04:34:12-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Open-weight 1M-context model with parallel tool execution"
+   ],
+   "release_url": "https://www.producthunt.com/products/deepseek",
+   "contact_url": "https://www.producthunt.com/products/deepseek",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Once UI 3.x",
+   "name": "Lorant One",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-07T14:52:51-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "The design system your AI agent writes, checks and runs"
+   ],
+   "release_url": "https://www.producthunt.com/products/once-ui-for-figma",
+   "contact_url": "https://www.producthunt.com/products/once-ui-for-figma",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Muse Realtime Voice",
+   "name": "Rohan Chaubey",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T10:09:01-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Meta's real-time voice model with 200+ preset voices"
+   ],
+   "release_url": "https://www.producthunt.com/products/meta-ai",
+   "contact_url": "https://www.producthunt.com/products/meta-ai",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "ElevenLabs Voice Changer v2",
+   "name": "Surya",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T03:50:31-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Swap your voice but keep your emotion and timing"
+   ],
+   "release_url": "https://www.producthunt.com/products/elevenlabs",
+   "contact_url": "https://www.producthunt.com/products/elevenlabs",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Ginnel",
+   "name": "Naval Bhandari",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-10T01:42:49-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "A taskbar, Start menu and PC keys for your Mac"
+   ],
+   "release_url": "https://www.producthunt.com/products/ginnel",
+   "contact_url": "https://www.producthunt.com/products/ginnel",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "ABBYY FineParser",
+   "name": "fmerian",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-08T09:52:40-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Self-hosted document parsing that cuts LLM tokens by 40%"
+   ],
+   "release_url": "https://www.producthunt.com/products/abbyy-fineparser",
+   "contact_url": "https://www.producthunt.com/products/abbyy-fineparser",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Helix GTM",
+   "name": "Jonno Riekwel",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-07T08:16:25-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Each GTM task as an AI tool"
+   ],
+   "release_url": "https://www.producthunt.com/products/helix-gtm",
+   "contact_url": "https://www.producthunt.com/products/helix-gtm",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "NeedleVox",
+   "name": "hooosberg",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-10T13:29:44-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "4 MB offline Mac voice input for Vibe Coding"
+   ],
+   "release_url": "https://www.producthunt.com/products/needlevox",
+   "contact_url": "https://www.producthunt.com/products/needlevox",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Wring 2.0",
+   "name": "Ashwani Gupta",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T08:52:37-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Redact secrets before you paste into AI, offline on your Mac"
+   ],
+   "release_url": "https://www.producthunt.com/products/wring",
+   "contact_url": "https://www.producthunt.com/products/wring",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "polystatus.dev",
+   "name": "fmerian",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-15T11:34:56-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "A free status page for your site in seconds"
+   ],
+   "release_url": "https://www.producthunt.com/products/polylane",
+   "contact_url": "https://www.producthunt.com/products/polylane",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Hebbian RUA",
+   "name": "Brandon",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T07:17:01-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "The fastest, simplest way to control robots with AI"
+   ],
+   "release_url": "https://www.producthunt.com/products/hebbian-rua",
+   "contact_url": "https://www.producthunt.com/products/hebbian-rua",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "NanoCorp",
+   "name": "Pierre-Louis Soulié",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T10:31:26-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "AI agents that build, launch and run your online business"
+   ],
+   "release_url": "https://www.producthunt.com/products/nanocorp",
+   "contact_url": "https://www.producthunt.com/products/nanocorp",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "B8Grid",
+   "name": "Zac Zuo",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-15T20:57:09-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Source control for parallel AI coding agents"
+   ],
+   "release_url": "https://www.producthunt.com/products/b8grid",
+   "contact_url": "https://www.producthunt.com/products/b8grid",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Suzu Transcribe",
+   "name": "Alex Chien",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T17:10:03-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Turn a song into sheet music for every instrument"
+   ],
+   "release_url": "https://www.producthunt.com/products/suzu-transcribe",
+   "contact_url": "https://www.producthunt.com/products/suzu-transcribe",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Snap by Brila",
+   "name": "Ivan Braun",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T11:11:12-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Build a website from a single video of your business"
+   ],
+   "release_url": "https://www.producthunt.com/products/snap-by-brila",
+   "contact_url": "https://www.producthunt.com/products/snap-by-brila",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "ulpaso",
+   "name": "Minkyu Lee",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T06:27:12-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Make a song with AI and edit it track by track"
+   ],
+   "release_url": "https://www.producthunt.com/products/ulpaso-2",
+   "contact_url": "https://www.producthunt.com/products/ulpaso-2",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Ichi Go",
+   "name": "Tim Raiter",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T20:14:56-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "From a prompt to a 3D house and permit plans"
+   ],
+   "release_url": "https://www.producthunt.com/products/ichi-go",
+   "contact_url": "https://www.producthunt.com/products/ichi-go",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Revternal",
+   "name": "Nichole Elizabeth DeMerè (Eithiriel)",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-12T10:05:19-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Turn your product demo into a list of potential customers"
+   ],
+   "release_url": "https://www.producthunt.com/products/revternal",
+   "contact_url": "https://www.producthunt.com/products/revternal",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "StackBlaze",
+   "name": "Adam Kamali",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-10T18:28:44-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Take AI-generated apps from prototype to production"
+   ],
+   "release_url": "https://www.producthunt.com/products/stackblaze",
+   "contact_url": "https://www.producthunt.com/products/stackblaze",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Drift: One Life",
+   "name": "Divyaansh Anuj",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T18:41:46-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Play a whole life from inside the human body"
+   ],
+   "release_url": "https://www.producthunt.com/products/drift-one-life",
+   "contact_url": "https://www.producthunt.com/products/drift-one-life",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Aura",
+   "name": "Mariusz Małek",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T11:59:05-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Pendant that remembers your deliverables and gets them done"
+   ],
+   "release_url": "https://www.producthunt.com/products/aura-50",
+   "contact_url": "https://www.producthunt.com/products/aura-50",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Proto-Mind",
+   "name": "Yurii Yaremenko",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T05:59:13-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Turn a screen recording into a prototype you can try in chat"
+   ],
+   "release_url": "https://www.producthunt.com/products/proto-mind",
+   "contact_url": "https://www.producthunt.com/products/proto-mind",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Gesit",
+   "name": "Azvya Erstevan",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T05:17:06-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Hands, eyes and ears for any AI app, and for accessibility"
+   ],
+   "release_url": "https://www.producthunt.com/products/gesit",
+   "contact_url": "https://www.producthunt.com/products/gesit",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Wandeo",
+   "name": "Jonno Riekwel",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-14T18:46:41-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Your end-to-end AI director for product videos"
+   ],
+   "release_url": "https://www.producthunt.com/products/wandeo",
+   "contact_url": "https://www.producthunt.com/products/wandeo",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "OpenQodex",
+   "name": "Siddhant Mohan",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T23:37:07-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Open source AI code review with your own AI subscription"
+   ],
+   "release_url": "https://www.producthunt.com/products/openqodex",
+   "contact_url": "https://www.producthunt.com/products/openqodex",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Revolte 2.0",
+   "name": "fmerian",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T18:10:14-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Your always-on software factory. You approve what ships."
+   ],
+   "release_url": "https://www.producthunt.com/products/revolte",
+   "contact_url": "https://www.producthunt.com/products/revolte",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Nabbra",
+   "name": "Abdallah Rezk",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-15T17:09:55-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Clearer speech for people with hearing loss, on your phone"
+   ],
+   "release_url": "https://www.producthunt.com/products/nabbra",
+   "contact_url": "https://www.producthunt.com/products/nabbra",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Inflow AI",
+   "name": "Rohan Chaubey",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T05:48:13-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Bring AI to every text field for context aware output"
+   ],
+   "release_url": "https://www.producthunt.com/products/meridian-16",
+   "contact_url": "https://www.producthunt.com/products/meridian-16",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Infinomni",
+   "name": "Andy",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T13:56:57-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Easily create and edit realistic 3D simulation environments"
+   ],
+   "release_url": "https://www.producthunt.com/products/infinomni",
+   "contact_url": "https://www.producthunt.com/products/infinomni",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "FeatureTape",
+   "name": "Milosz Gniewek",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T04:24:34-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Automate your products videos with prompts E2E!"
+   ],
+   "release_url": "https://www.producthunt.com/products/featuretape",
+   "contact_url": "https://www.producthunt.com/products/featuretape",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Heedeo",
+   "name": "fmerian",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-02T22:36:02-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Stop free trial abuse without asking users for a card"
+   ],
+   "release_url": "https://www.producthunt.com/products/heedeo",
+   "contact_url": "https://www.producthunt.com/products/heedeo",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Agentcall",
+   "name": "Anand Balakrishnan",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-11T00:59:36-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Your AI agents join meetings and speak 90+ languages"
+   ],
+   "release_url": "https://www.producthunt.com/products/agentcall-3",
+   "contact_url": "https://www.producthunt.com/products/agentcall-3",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Vaultite",
+   "name": "Lucas Takayasu",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T20:39:52-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "An knowledge base that you and all your AIs write together"
+   ],
+   "release_url": "https://www.producthunt.com/products/vaultite",
+   "contact_url": "https://www.producthunt.com/products/vaultite",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Radiq",
+   "name": "Ritvik Foujdar",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T20:11:10-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Radiq spots the work you repeat and builds the automation"
+   ],
+   "release_url": "https://www.producthunt.com/products/radiq",
+   "contact_url": "https://www.producthunt.com/products/radiq",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "tinytoken",
+   "name": "Junu Yang",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T16:45:21-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Track AI agent usage & resume chats from your Mac menu bar"
+   ],
+   "release_url": "https://www.producthunt.com/products/tinytoken",
+   "contact_url": "https://www.producthunt.com/products/tinytoken",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "TinySearch",
+   "name": "Lily Nguyen",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T21:44:34-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Web search API built for agents"
+   ],
+   "release_url": "https://www.producthunt.com/products/tinysearch",
+   "contact_url": "https://www.producthunt.com/products/tinysearch",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Space World ’96",
+   "name": "Christian Montoya",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-15T03:49:29-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Immersive re-creation of the Nintendo Space World 1996 expo"
+   ],
+   "release_url": "https://www.producthunt.com/products/space-world-96",
+   "contact_url": "https://www.producthunt.com/products/space-world-96",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Open Racer Sim",
+   "name": "Gabor Herget",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T02:58:22-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "A racing sim in your browser"
+   ],
+   "release_url": "https://www.producthunt.com/products/open-racer-sim",
+   "contact_url": "https://www.producthunt.com/products/open-racer-sim",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "FindMeProfit",
+   "name": "Christopher Rizzo",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T19:03:11-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Your second set of eyes at every garage sale."
+   ],
+   "release_url": "https://www.producthunt.com/products/findmeprofit",
+   "contact_url": "https://www.producthunt.com/products/findmeprofit",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Gamabl",
+   "name": "Shaun Gill",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T20:53:45-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Play and make 3D games by chatting"
+   ],
+   "release_url": "https://www.producthunt.com/products/gamabl",
+   "contact_url": "https://www.producthunt.com/products/gamabl",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Murshid Browser",
+   "name": "Emre Sokullu",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T00:47:04-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "An open-source Arc alternative with WebBrain AI in ⌘T"
+   ],
+   "release_url": "https://www.producthunt.com/products/murshid-browser",
+   "contact_url": "https://www.producthunt.com/products/murshid-browser",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Habit Spatial",
+   "name": "Bhavani Kalisetty",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T14:02:53-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "RL environments that train AI on 3D CAD and real physics"
+   ],
+   "release_url": "https://www.producthunt.com/products/rtrvr-ai",
+   "contact_url": "https://www.producthunt.com/products/rtrvr-ai",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Purrsuit",
+   "name": "Daniel Dafoe",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T23:42:38-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "A cozy 3D cat-petting game you can play with friends"
+   ],
+   "release_url": "https://www.producthunt.com/products/purrsuit-2",
+   "contact_url": "https://www.producthunt.com/products/purrsuit-2",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "stepinside",
+   "name": "Miguel Salinas",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-17T11:22:40-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Turn a real estate listing into a walkable 3D home tour"
+   ],
+   "release_url": "https://www.producthunt.com/products/stepinside",
+   "contact_url": "https://www.producthunt.com/products/stepinside",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  },
+  {
+   "company": "Tandem for Mac",
+   "name": "Piyush Sinha",
+   "website": "",
+   "github": "",
+   "release_version": "launch",
+   "release_date": "2026-12-16T06:28:30-08:00",
+   "launch_video": "unknown",
+   "video_verified": false,
+   "changelog": [
+    "Open-source Skydive alternative: a voice agent for your Mac"
+   ],
+   "release_url": "https://www.producthunt.com/products/tandem-for-mac",
+   "contact_url": "https://www.producthunt.com/products/tandem-for-mac",
+   "source": "producthunt",
+   "list_name": "Product Hunt launch (live)",
+   "saas": null
+  }
+ ]
+}
